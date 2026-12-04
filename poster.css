@@ -175,7 +175,16 @@ h1 em{ font-style:italic; color:var(--sage-deep); }
   flex:0 0 auto;
   margin-top:auto;
   background:var(--sage-deep); color:#EDE9DC;
-  padding:30px 56px 34px;
+  padding:20px 56px 24px;
+  display:flex; align-items:flex-end; justify-content:space-between; gap:48px;
+}
+.foot-main{ flex:1 1 auto; min-width:0; }
+.foot-qr{ margin:0; flex:0 0 auto; width:112px; }
+.foot-qr img{ display:block; width:112px; height:auto; }
+.foot-qr figcaption{
+  margin-top:7px; text-align:center;
+  font-size:6.4px; letter-spacing:.16em; text-transform:uppercase;
+  color:rgba(237,233,220,.7);
 }
 .foot-claims{
   display:flex; gap:44px;

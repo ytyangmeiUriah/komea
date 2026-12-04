@@ -1,5 +1,7 @@
 # KOMEA — The Cream №01
 
+Live: **https://ytyangmeiuriah.github.io/komea/**
+
 A single-page concept storefront for a face cream made of aloe vera, coconut oil and rice extract.
 
 ## Run it
@@ -66,4 +68,5 @@ swift tools/read-qr.swift assets/qr-final.png                          # prints 
 
 - Ink `#1E231C` on paper `#F6F3EA`, error correction H, 54 px per module — comfortable for print at 30–50 mm.
 - A QR only works if it encodes a reachable address. `file:///…` will not open from a phone, and `localhost` points at the phone itself. Use a public URL, or a LAN IP on the same Wi-Fi.
+- `assets/qr-final.png` is the print QR: it decodes to the live site and sits in the A3 poster footer.
 - `assets/qr-lan.png` is a local test: it decodes to `http://10.203.6.90:8000/`, which works only while `python3 -m http.server 8000` is running in `komea/` and the phone is on the same network.
