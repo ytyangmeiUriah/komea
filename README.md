@@ -1,0 +1,69 @@
+# KOMEA — The Cream №01
+
+A single-page concept storefront for a face cream made of aloe vera, coconut oil and rice extract.
+
+## Run it
+
+No build step, no dependencies.
+
+```bash
+open index.html
+# or, to serve it over http
+python3 -m http.server 5173   # → http://localhost:5173
+```
+
+## Files
+
+| File | What it is |
+| --- | --- |
+| `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, shop card, reviews, FAQ, newsletter, footer, cart drawer. |
+| `styles.css` | Design system: colour tokens, type scale, components, responsive rules (1080 / 900 / 640 px). |
+| `script.js` | Cart, drawer, size + quantity picking, FAQ accordion, scroll reveals, count-up, newsletter validation, toast. |
+| `assets/` | Four AI-generated photographs (1024×928): product hero, cream texture, ingredient bowls, studio shelf. |
+
+## What works
+
+- **Cart** — one size, 100 ml at ¥50 (RMB). Set quantity, add to bag. Saved in `localStorage` (`komea-cart-v2`), so it survives a reload. The drawer shows line items, a free-shipping meter (free over ¥99), a subtotal and a demo checkout.
+- **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and shipping.
+- **Newsletter** — client-side email check with inline validation messages.
+- **Motion** — scroll reveals and stat count-ups, all disabled under `prefers-reduced-motion`.
+
+## Demo boundaries
+
+- No backend, payment provider or stock system. "Checkout" is a notice, not an order.
+- Brand, prices, review quotes, study numbers and batch story are written for this demo.
+- The photographs are AI-generated stand-ins, not photos of a real product.
+
+## A3 poster
+
+A print-ready vertical poster of the same product, built as HTML so the type stays vector in the PDF.
+
+| File | What it is |
+| --- | --- |
+| `poster.html` / `poster.css` | The A3 artwork (297 × 420 mm, margins 0, one page). |
+| `poster-A3.pdf` | Single-page A3 PDF, 841.9 × 1191 pt, text as vector. |
+| `poster-A3.png` | 3508 × 4963 px (300 dpi) raster of the same page. |
+| `poster-preview.png` | 1404 × 1986 px screen preview. |
+
+Rebuild:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+  --disable-gpu --no-pdf-header-footer --print-to-pdf=poster-A3.pdf poster.html
+pdftoppm -r 300 -png -singlefile poster-A3.pdf poster-A3
+```
+
+The poster uses `assets/hero-print.jpg`, a 2048 px upscale of the hero photo for print resolution. No bleed is included; add 3 mm if the printer asks.
+
+## QR code
+
+The QR tools are dependency-free: Apple CoreImage draws the matrix, Apple Vision reads it back as a check.
+
+```bash
+./tools/make-qr.sh https://your-domain.example/ assets/qr-final.png   # 1998 px, 4-module quiet zone
+swift tools/read-qr.swift assets/qr-final.png                          # prints the decoded payload
+```
+
+- Ink `#1E231C` on paper `#F6F3EA`, error correction H, 54 px per module — comfortable for print at 30–50 mm.
+- A QR only works if it encodes a reachable address. `file:///…` will not open from a phone, and `localhost` points at the phone itself. Use a public URL, or a LAN IP on the same Wi-Fi.
+- `assets/qr-lan.png` is a local test: it decodes to `http://10.203.6.90:8000/`, which works only while `python3 -m http.server 8000` is running in `komea/` and the phone is on the same network.

@@ -1,0 +1,190 @@
+@page { size: A3; margin: 0; }
+
+:root{
+  --paper:#F6F3EA;
+  --ink:#1E231C;
+  --muted:#6B7164;
+  --sage-deep:#48543F;
+  --line:rgba(30,35,28,.16);
+  --serif:"Didot","Bodoni 72","Bodoni MT","Hoefler Text","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+
+*{ box-sizing:border-box; }
+
+html,body{ margin:0; padding:0; }
+
+body{
+  width:1122.52px;
+  height:1587.4px;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+  overflow:hidden;
+}
+
+.poster{ width:100%; height:100%; display:flex; flex-direction:column; }
+
+/* ---------- top strip ---------- */
+.topbar{
+  height:44px; flex:0 0 44px;
+  background:var(--sage-deep); color:#EDE9DC;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 56px;
+  font-size:8px; letter-spacing:.26em; text-transform:uppercase;
+}
+.topbar-mid{ opacity:.66; }
+
+/* ---------- sheet ---------- */
+.sheet{
+  flex:1 1 auto; min-height:0;
+  padding:56px 56px 0;
+  display:flex; flex-direction:column;
+}
+
+.head{ display:flex; align-items:flex-end; justify-content:space-between; }
+
+.brand{
+  font-family:var(--serif); font-size:28px; line-height:1;
+  letter-spacing:.36em; text-transform:uppercase;
+}
+
+.head-meta{
+  font-size:8.5px; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--muted); padding-bottom:4px;
+}
+
+.headline{ margin-top:46px; }
+
+.eyebrow{
+  display:flex; align-items:center; gap:14px; margin:0;
+  font-size:8.5px; letter-spacing:.28em; text-transform:uppercase; color:var(--muted);
+}
+.rule{ width:36px; height:1px; background:currentColor; opacity:.55; }
+
+h1{
+  margin:24px 0 0;
+  font-family:var(--serif); font-weight:400;
+  font-size:112px; line-height:.94; letter-spacing:-.022em;
+}
+h1 em{ font-style:italic; color:var(--sage-deep); }
+
+/* ---------- image + info ---------- */
+.body{
+  margin-top:42px;
+  display:grid;
+  grid-template-columns:700px 1fr;
+  gap:44px;
+  align-items:stretch;
+}
+
+.plate{ position:relative; margin:0; height:860px; }
+
+.plate .photo{
+  display:block; width:100%; height:100%;
+  object-fit:cover; object-position:50% 47%;
+  border-radius:350px 350px 4px 4px;
+}
+
+.batch{
+  position:absolute; top:28px; left:28px;
+  background:var(--paper); color:var(--ink);
+  font-size:7.5px; letter-spacing:.22em; text-transform:uppercase;
+  padding:8px 13px; border-radius:999px;
+}
+
+.seal{
+  position:absolute; top:30px; right:28px;
+  width:94px; height:94px; border-radius:50%;
+  background:rgba(246,243,234,.94);
+  border:1px solid rgba(30,35,28,.10);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--serif); font-size:25px; letter-spacing:.02em;
+  box-shadow:0 18px 42px -30px rgba(30,35,28,.65);
+}
+
+.swatch{
+  position:absolute; left:-36px; bottom:46px;
+  width:180px; height:180px; object-fit:cover;
+  border:7px solid var(--paper);
+  border-radius:2px;
+  box-shadow:0 26px 48px -38px rgba(30,35,28,.7);
+}
+
+.info{ display:flex; flex-direction:column; min-width:0; padding:2px 0 2px; }
+
+.lead{
+  margin:0; max-width:33ch;
+  font-size:13.5px; line-height:1.66; color:#3F463B;
+}
+
+.stats{
+  list-style:none; margin:34px 0 0; padding:0;
+  border-top:1px solid var(--line);
+}
+.stats li{
+  display:flex; align-items:flex-start; justify-content:space-between; gap:14px;
+  padding:15px 0; border-bottom:1px solid var(--line);
+}
+.pct{ font-family:var(--serif); font-size:31px; line-height:.9; white-space:nowrap; }
+.pct span{ font-size:12px; vertical-align:top; margin-left:1px; }
+.lab{
+  text-align:right; font-size:8px; line-height:1.55;
+  letter-spacing:.2em; text-transform:uppercase;
+}
+.lab em{
+  display:block; font-family:var(--serif); font-style:italic;
+  font-size:9.5px; letter-spacing:0; text-transform:none; color:var(--muted);
+}
+
+.quote{
+  margin:30px 0 0; padding:22px 0 0; border-top:1px solid var(--line);
+}
+.quote p{
+  margin:0; font-family:var(--serif); font-style:italic;
+  font-size:20px; line-height:1.38; letter-spacing:-.005em;
+}
+.quote cite{
+  display:block; margin-top:14px;
+  font-family:var(--sans); font-style:normal;
+  font-size:7.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);
+}
+
+.price{
+  margin-top:auto; padding-top:26px; border-top:1px solid var(--ink);
+}
+.price-label{
+  margin:0; font-size:8px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);
+}
+.price-num{
+  margin:10px 0 12px; font-family:var(--serif); font-size:84px; line-height:.9; letter-spacing:-.02em;
+}
+.price-note{
+  margin:0; font-size:7.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted);
+}
+
+.caption{
+  margin:16px 0 0; width:700px;
+  font-family:var(--serif); font-style:italic; font-size:12px; line-height:1.5; color:var(--muted);
+}
+
+/* ---------- footer ---------- */
+.foot{
+  flex:0 0 auto;
+  margin-top:auto;
+  background:var(--sage-deep); color:#EDE9DC;
+  padding:30px 56px 34px;
+}
+.foot-claims{
+  display:flex; gap:44px;
+  padding-bottom:15px; border-bottom:1px solid rgba(237,233,220,.26);
+  font-size:8.5px; letter-spacing:.24em; text-transform:uppercase;
+}
+.foot-line{
+  display:flex; justify-content:space-between;
+  padding-top:15px;
+  font-size:8px; letter-spacing:.18em; text-transform:uppercase;
+  color:rgba(237,233,220,.7);
+}
