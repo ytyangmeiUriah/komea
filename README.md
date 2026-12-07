@@ -18,7 +18,7 @@ python3 -m http.server 5173   # → http://localhost:5173
 
 | File | What it is |
 | --- | --- |
-| `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, product card, reviews, FAQ, newsletter, footer. |
+| `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, product card, FAQ, newsletter, footer. |
 | `styles.css` | Design system: colour tokens, type scale, components, responsive rules (1080 / 900 / 640 px). |
 | `script.js` | Mobile nav, FAQ accordion, scroll reveals, stat count-up, newsletter validation. No cart code. |
 | `assets/` | Four AI-generated photographs (1024×928): product hero, cream texture, ingredient bowls, studio shelf. |
@@ -33,7 +33,7 @@ python3 -m http.server 5173   # → http://localhost:5173
 ## Demo boundaries
 
 - No backend, payment provider, cart or checkout. The page cannot take an order.
-- Brand, price, review quotes, study numbers and batch story are written for this demo.
+- Brand, price, study numbers and batch story are written for this demo.
 - The photographs are AI-generated stand-ins, not photos of a real product.
 
 ## A3 poster
