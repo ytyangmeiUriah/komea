@@ -2,7 +2,7 @@
 
 Live: **https://ytyangmeiuriah.github.io/komea/**
 
-A single-page concept storefront for a face cream made of aloe vera, coconut oil and rice extract.
+A single-page brand site for a face cream made of aloe vera, coconut oil and rice extract. No store, no cart, no checkout.
 
 ## Run it
 
@@ -18,22 +18,22 @@ python3 -m http.server 5173   # → http://localhost:5173
 
 | File | What it is |
 | --- | --- |
-| `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, shop card, reviews, FAQ, newsletter, footer, cart drawer. |
+| `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, product card, reviews, FAQ, newsletter, footer. |
 | `styles.css` | Design system: colour tokens, type scale, components, responsive rules (1080 / 900 / 640 px). |
-| `script.js` | Cart, drawer, size + quantity picking, FAQ accordion, scroll reveals, count-up, newsletter validation, toast. |
+| `script.js` | Mobile nav, FAQ accordion, scroll reveals, stat count-up, newsletter validation. No cart code. |
 | `assets/` | Four AI-generated photographs (1024×928): product hero, cream texture, ingredient bowls, studio shelf. |
 
 ## What works
 
-- **Cart** — one size, 100 ml at ¥50 (RMB). Set quantity, add to bag. Saved in `localStorage` (`komea-cart-v2`), so it survives a reload. The drawer shows line items, a free-shipping meter (free over ¥99), a subtotal and a demo checkout.
-- **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and shipping.
+- **Product card** — one size, 100 ml, ¥50 (RMB), presented with size, jar, batch and price facts, plus a plain note that nothing is sold here. There is no cart, no quantity picker and no checkout.
+- **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life and refills.
 - **Newsletter** — client-side email check with inline validation messages.
 - **Motion** — scroll reveals and stat count-ups, all disabled under `prefers-reduced-motion`.
 
 ## Demo boundaries
 
-- No backend, payment provider or stock system. "Checkout" is a notice, not an order.
-- Brand, prices, review quotes, study numbers and batch story are written for this demo.
+- No backend, payment provider, cart or checkout. The page cannot take an order.
+- Brand, price, review quotes, study numbers and batch story are written for this demo.
 - The photographs are AI-generated stand-ins, not photos of a real product.
 
 ## A3 poster
