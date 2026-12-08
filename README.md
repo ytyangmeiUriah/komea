@@ -25,7 +25,7 @@ python3 -m http.server 5173   # → http://localhost:5173
 
 ## What works
 
-- **Product cards** — The Cream №01 (amber jar, gold lid) and The Rose Mist №02 (slim amber bottle, black spray head), both 100 ml and ¥50, presented with size, material, batch and price facts. No cart, no quantity picker and no checkout.
+- **Product cards** — The Cream №01 (amber jar, gold lid) and The Rose Mist №02 (slim amber bottle, black spray head), the cream at 100 ml and the mist at 50 ml, both ¥50, presented with size, material, batch and price facts. No cart, no quantity picker and no checkout.
 - **The reason** — deep-sage band stating that every jar sold helps fund a charity ARK class for a village in Cambodia, linked to the newsletter.
 - **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and where the money goes.
 - **Newsletter** — client-side email check with inline validation messages.
