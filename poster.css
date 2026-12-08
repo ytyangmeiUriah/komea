@@ -152,6 +152,19 @@ h1 em{ font-style:italic; color:var(--sage-deep); }
   font-size:7.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);
 }
 
+.reason{
+  margin-top:26px; padding-top:18px; border-top:1px solid var(--line);
+}
+.reason-kicker{
+  margin:0 0 8px; font-size:8px; letter-spacing:.22em; text-transform:uppercase; color:var(--clay);
+}
+.reason-line{
+  margin:0; max-width:34ch; font-family:var(--serif); font-size:17px; line-height:1.4; letter-spacing:-.005em;
+}
+.reason-meta{
+  margin:10px 0 0; font-size:7.5px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted);
+}
+
 .price{
   margin-top:auto; padding-top:26px; border-top:1px solid var(--ink);
 }
