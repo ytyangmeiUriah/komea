@@ -266,6 +266,13 @@ h2 em{font-style:italic}
 .buy-note{font-size:12.5px;line-height:1.65;color:var(--muted);max-width:42ch;margin-bottom:22px}
 .buy-link{color:var(--ink)}
 
+.buy-card + .buy-card{margin-top:clamp(36px,4.5vw,60px)}
+@media (min-width:901px){
+  .buy-card--mist .buy-media{order:2}
+  .buy-card--mist .buy-body{order:1}
+}
+.buy-card--mist .buy-media img{object-position:50% 46%}
+
 .shop-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:28px;flex-wrap:wrap}
 .shop-meta p{font-size:12.5px;color:var(--muted);max-width:52ch}
 

@@ -2,7 +2,7 @@
 
 Live: **https://ytyangmeiuriah.github.io/komea/**
 
-A single-page brand site for a face cream made of aloe vera, coconut oil and rice extract — a fundraising project for a charity ARK class in a village in Cambodia. No store, no cart, no checkout.
+A single-page brand site for two products — a face cream of aloe vera, coconut oil and rice extract, and a rose mist of rose water and rose petals — a fundraising project for a charity ARK class in a village in Cambodia. No store, no cart, no checkout.
 
 ## Run it
 
@@ -21,11 +21,11 @@ python3 -m http.server 5173   # → http://localhost:5173
 | `index.html` | All copy and markup: hero, claims, intro, ingredients, quote band, stats, ritual, product card, FAQ, newsletter, footer. |
 | `styles.css` | Design system: colour tokens, type scale, components, responsive rules (1080 / 900 / 640 px). |
 | `script.js` | Mobile nav, FAQ accordion, scroll reveals, stat count-up, newsletter validation. No cart code. |
-| `assets/` | Four AI-generated photographs (1024×928): product hero, cream texture, ingredient bowls, studio shelf. |
+| `assets/` | Six AI-generated photographs (1024×928): cream hero, cream texture, ingredient bowls, studio shelf, rose mist, rose petals; `mist-print.jpg` and `hero-print.jpg` are 2048 px upscales for print. |
 
 ## What works
 
-- **Product card** — one size, 100 ml, ¥50 (RMB), presented with size, jar, batch and price facts, plus a plain note that nothing is sold here. There is no cart, no quantity picker and no checkout.
+- **Product cards** — The Cream №01 (amber jar, gold lid) and The Rose Mist №02 (slim amber bottle, black spray head), both 100 ml and ¥50, presented with size, material, batch and price facts. No cart, no quantity picker and no checkout.
 - **The reason** — deep-sage band stating that every jar sold helps fund a charity ARK class for a village in Cambodia, linked to the newsletter.
 - **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and where the money goes.
 - **Newsletter** — client-side email check with inline validation messages.
@@ -43,9 +43,12 @@ A print-ready vertical poster of the same product, built as HTML so the type sta
 
 | File | What it is |
 | --- | --- |
-| `poster.html` / `poster.css` | The A3 artwork (297 × 420 mm, margins 0, one page). |
+| `poster.html` / `poster.css` | The Cream A3 artwork (297 × 420 mm, margins 0, one page). |
+| `poster-mist.html` / `poster-mist.css` | The Rose Mist A3 artwork, same grid and type. |
 | `poster-A3.pdf` | Single-page A3 PDF, 841.9 × 1191 pt, text as vector. |
 | `poster-A3.png` | 3508 × 4963 px (300 dpi) raster of the same page. |
+| `poster-mist-A3.pdf` | Single-page A3 PDF of the Rose Mist poster. |
+| `poster-mist-A3.png` | 3508 × 4963 px (300 dpi) raster of the Rose Mist poster. |
 | `poster-preview.png` | 1404 × 1986 px screen preview. |
 
 Rebuild:
@@ -55,6 +58,8 @@ Rebuild:
   --disable-gpu --no-pdf-header-footer --print-to-pdf=poster-A3.pdf poster.html
 pdftoppm -r 300 -png -singlefile poster-A3.pdf poster-A3
 ```
+
+The Rose Mist poster uses the same commands with `poster-mist.html` and `poster-mist-A3.pdf`.
 
 The poster uses `assets/hero-print.jpg`, a 2048 px upscale of the hero photo for print resolution. No bleed is included; add 3 mm if the printer asks.
 
