@@ -4,3 +4,5 @@
   color:var(--muted); letter-spacing:.01em; padding-top:5px;
 }
 .stats li{ align-items:flex-start; }
+/* keep the petal swatch clear of the rose in the photo */
+.swatch{ width:154px; height:154px; bottom:88px; }
