@@ -2,7 +2,7 @@
 
 Live: **https://ytyangmeiuriah.github.io/komea/**
 
-A single-page brand site for a face cream made of aloe vera, coconut oil and rice extract. No store, no cart, no checkout.
+A single-page brand site for a face cream made of aloe vera, coconut oil and rice extract — a fundraising project for a charity ARK class in a village in Cambodia. No store, no cart, no checkout.
 
 ## Run it
 
@@ -26,19 +26,20 @@ python3 -m http.server 5173   # → http://localhost:5173
 ## What works
 
 - **Product card** — one size, 100 ml, ¥50 (RMB), presented with size, jar, batch and price facts, plus a plain note that nothing is sold here. There is no cart, no quantity picker and no checkout.
-- **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life and refills.
+- **The reason** — deep-sage band stating that every jar sold helps fund a charity ARK class for a village in Cambodia, linked to the newsletter.
+- **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and where the money goes.
 - **Newsletter** — client-side email check with inline validation messages.
 - **Motion** — scroll reveals and stat count-ups, all disabled under `prefers-reduced-motion`.
 
 ## Demo boundaries
 
 - No backend, payment provider, cart or checkout. The page cannot take an order.
-- Brand, price, study numbers and batch story are written for this demo.
+- Brand, price, study numbers, batch story and the ARK class fundraising line are written for this demo; there is no donation flow.
 - The photographs are AI-generated stand-ins, not photos of a real product.
 
 ## A3 poster
 
-A print-ready vertical poster of the same product, built as HTML so the type stays vector in the PDF.
+A print-ready vertical poster of the same product, built as HTML so the type stays vector in the PDF. It carries the ARK class fundraising line and a QR to the live site.
 
 | File | What it is |
 | --- | --- |
