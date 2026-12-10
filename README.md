@@ -25,7 +25,7 @@ python3 -m http.server 5173   # → http://localhost:5173
 
 ## What works
 
-- **Product cards** — The Cream №01 (amber jar, gold lid) and The Rose Mist №02 (slim amber bottle, black spray head), the cream at 100 ml and the mist at 50 ml, both ¥50, presented with size, material, batch and price facts. No cart, no quantity picker and no checkout.
+- **Product cards** — The Cream №01 (amber jar, gold lid) and The Rose Mist №02 (slim amber bottle, black spray head), the cream at 100 ml and the mist at 50 ml, both ¥49.99, presented with size, material, batch and price facts. No cart, no quantity picker and no checkout.
 - **The reason** — deep-sage band stating that every jar sold helps fund a charity ARK class for a village in Cambodia, linked to the newsletter.
 - **FAQ** — single-open accordion with real answers on sensitivity, scent, actives, shelf life, refills and where the money goes.
 - **Newsletter** — client-side email check with inline validation messages.
@@ -64,7 +64,7 @@ The invitation uses `poster-invite.html` and `poster-invite-A3.pdf`.
 
 ### Invitation poster
 
-`poster-invite.html` / `poster-invite.css` — an A3 invitation for the **Christmas Sale** at **ISB Commons, Wednesday 16 December 2026, 8:00 – 11:00**, with every sale helping fund the charity ARK class. Reuses the same grid, type and footer as the product posters.
+`poster-invite.html` / `poster-invite.css` — an A3 invitation for the **Christmas Sale** at **ISB Commons, Wednesday 16 December 2026, 8:00 – 11:00**, with every sale helping fund the charity ARK class and both formulas at ¥49.99. Reuses the same grid, type and footer as the product posters.
 
 | File | What it is |
 | --- | --- |
