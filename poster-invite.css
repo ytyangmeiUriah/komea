@@ -1,8 +1,12 @@
 /* Invitation variant — information first, no display headline. */
-.masthead{ margin-top:46px; }
+.masthead{ margin-top:42px; }
+.event-name{
+  margin:14px 0 0; font-size:20px; font-weight:600;
+  letter-spacing:.24em; text-transform:uppercase; color:#A9603F;
+}
 .masthead h1{
-  margin:16px 0 0; font-family:var(--serif); font-weight:400;
-  font-size:54px; line-height:1.06; letter-spacing:-.02em;
+  margin:10px 0 0; font-family:var(--serif); font-weight:600;
+  font-size:76px; line-height:1.02; letter-spacing:-.025em;
 }
 .m-day{
   display:block; margin:0 0 4px;
@@ -10,10 +14,15 @@
   letter-spacing:0; color:var(--sage-deep);
 }
 .m-where{
-  margin:12px 0 0; font-family:var(--serif);
-  font-size:26px; line-height:1.2; letter-spacing:-.01em;
+  margin:12px 0 0; font-family:var(--serif); font-weight:600;
+  font-size:36px; line-height:1.12; letter-spacing:-.02em;
 }
-.body{ margin-top:96px; }
+.m-cause{
+  margin:18px 0 0; padding:12px 16px; background:rgba(72,84,63,.12);
+  font-family:var(--sans); font-weight:600; font-size:13px;
+  letter-spacing:.12em; text-transform:uppercase; color:var(--sage-deep);
+}
+.body{ margin-top:44px; }
 
 .what{
   margin:30px 0 0; padding:0; border-top:1px solid var(--line);

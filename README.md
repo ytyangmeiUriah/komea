@@ -64,7 +64,7 @@ The invitation uses `poster-invite.html` and `poster-invite-A3.pdf`.
 
 ### Invitation poster
 
-`poster-invite.html` / `poster-invite.css` — an A3 invitation to see both formulas at **ISB Commons, Wednesday 16 December 2026, 8:00 – 11:00**. Reuses the same grid, type and footer as the product posters.
+`poster-invite.html` / `poster-invite.css` — an A3 invitation for the **Christmas Sale** at **ISB Commons, Wednesday 16 December 2026, 8:00 – 11:00**, with every sale helping fund the charity ARK class. Reuses the same grid, type and footer as the product posters.
 
 | File | What it is |
 | --- | --- |
