@@ -34,3 +34,13 @@
 .reason{ margin-top:34px; padding-top:18px; border-top:1px solid var(--line); }
 .inv-price{ margin-top:auto; }
 .inv-price .price-num{ font-size:60px; margin:10px 0 12px; }
+
+/* right column — larger, clearer supporting copy */
+.info .lead{ font-size:15px; line-height:1.62; color:#343B31; max-width:32ch; }
+.what dt{ font-size:9.5px; letter-spacing:.18em; color:#5B6155; }
+.what dd{ font-size:15.5px; line-height:1.32; }
+.reason-kicker{ font-size:9px; letter-spacing:.2em; color:#6A6F62; }
+.reason-line{ font-size:18.5px; line-height:1.42; }
+.reason-meta{ font-size:9px; letter-spacing:.15em; color:#6A6F62; }
+.price-label{ font-size:10px; letter-spacing:.2em; color:#5B6155; }
+.price-note{ font-size:9px; letter-spacing:.14em; color:#5B6155; }
