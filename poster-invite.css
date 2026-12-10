@@ -1,0 +1,17 @@
+/* Invitation variant of the A3 poster — inherits poster.css */
+.event{
+  margin:28px 0 0; padding:0; border-top:1px solid var(--line);
+}
+.event div{
+  padding:12px 0; border-bottom:1px solid var(--line);
+}
+.event div:last-child{ border-bottom:0; }
+.event dt{
+  font-family:var(--sans); font-size:8px; letter-spacing:.22em;
+  text-transform:uppercase; color:var(--muted); margin-bottom:6px;
+}
+.event dd{
+  margin:0; font-family:var(--serif); font-size:15px; line-height:1.3;
+}
+.price-num{ font-size:84px; letter-spacing:-.02em; }
+.seal{ font-size:23px; }

@@ -39,7 +39,7 @@ python3 -m http.server 5173   # → http://localhost:5173
 
 ## A3 poster
 
-A print-ready vertical poster of the same product, built as HTML so the type stays vector in the PDF. It carries the ARK class fundraising line and a QR to the live site.
+A set of print-ready vertical posters, built as HTML so the type stays vector in the PDF. Each carries the ARK class fundraising line and a QR to the live site.
 
 | File | What it is |
 | --- | --- |
@@ -60,6 +60,19 @@ pdftoppm -r 300 -png -singlefile poster-A3.pdf poster-A3
 ```
 
 The Rose Mist poster uses the same commands with `poster-mist.html` and `poster-mist-A3.pdf`.
+The invitation uses `poster-invite.html` and `poster-invite-A3.pdf`.
+
+### Invitation poster
+
+`poster-invite.html` / `poster-invite.css` — an A3 invitation to see both formulas at **ISB Commons, Wednesday 16 December 2026, 8:00 – 11:00**. Reuses the same grid, type and footer as the product posters.
+
+| File | What it is |
+| --- | --- |
+| `poster-invite-A3.pdf` | Single-page A3 PDF. |
+| `poster-invite-A3.png` | 3508 × 4963 px (300 dpi). |
+| `poster-invite-preview.png` | 1404 × 1986 px screen preview. |
+
+Photo: `assets/invite.jpg` (1024 × 928) with `assets/invite-print.jpg` (2048 × 1856) used in the poster.
 
 The poster uses `assets/hero-print.jpg`, a 2048 px upscale of the hero photo for print resolution. No bleed is included; add 3 mm if the printer asks.
 
