@@ -198,7 +198,7 @@ h2 em{font-style:italic}
 /* ---------- ingredients ---------- */
 .ingredients{background:var(--paper-soft);border-block:1px solid var(--line-soft)}
 .sec-head{max-width:760px}
-.ing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:clamp(44px,5vw,68px)}
+.ing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,2vw,28px);margin-top:clamp(44px,5vw,68px)}
 .ing{
   background:var(--cream);border:1px solid rgba(30,35,28,.07);border-radius:4px;
   padding:clamp(26px,3vw,38px);display:flex;flex-direction:column;
