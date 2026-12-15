@@ -120,6 +120,13 @@ h1 em{ font-style:italic; color:var(--sage-deep); }
   font-size:13.5px; line-height:1.66; color:#3F463B;
 }
 
+.note{
+  margin:16px 0 0; padding:9px 12px; border-left:2px solid var(--clay);
+  background:rgba(169,96,63,.08);
+  font-family:var(--sans); font-size:9.5px; line-height:1.5; letter-spacing:.03em; color:#5B3A2A;
+}
+.note b{ font-weight:600; letter-spacing:.14em; text-transform:uppercase; font-size:8.5px; }
+
 .stats{
   list-style:none; margin:34px 0 0; padding:0;
   border-top:1px solid var(--line);

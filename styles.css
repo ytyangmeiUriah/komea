@@ -265,6 +265,7 @@ h2 em{font-style:italic}
 .product-facts dt{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .product-facts dd{font-size:13px;color:var(--ink-soft);text-align:right}
 .buy-note{font-size:12.5px;line-height:1.65;color:var(--muted);max-width:42ch;margin-bottom:22px}
+.buy-note--flag{color:var(--ink);border-left:2px solid var(--clay);padding-left:10px;max-width:40ch}
 .buy-link{color:var(--ink)}
 
 .buy-card + .buy-card{margin-top:clamp(36px,4.5vw,60px)}
