@@ -415,3 +415,21 @@ h2 em{font-style:italic}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* ingredient roles */
+.roles-wrap{margin-top:clamp(44px,5vw,68px);border-top:1px solid var(--line)}
+.roles{width:100%;border-collapse:collapse}
+.roles thead th{font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}
+.roles tbody th{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:-.01em;text-align:left;padding:18px;border-bottom:1px solid var(--line-soft);vertical-align:top;white-space:nowrap}
+.roles tbody td{font-size:14px;line-height:1.65;color:var(--ink-soft);padding:18px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.roles tbody td:nth-child(2){color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.roles-note{margin-top:18px;font-size:12.5px;line-height:1.6;color:var(--muted);max-width:80ch}
+@media (max-width:700px){
+  .roles thead{display:none}
+  .roles,.roles tbody,.roles tr,.roles th,.roles td{display:block;width:100%}
+  .roles tr{padding:18px 0;border-bottom:1px solid var(--line-soft)}
+  .roles tbody th,.roles tbody td{border:0;padding:0}
+  .roles tbody th{font-size:24px;margin-bottom:4px}
+  .roles tbody td:nth-child(2){font-size:11px;margin-bottom:8px}
+  .roles tbody td:nth-child(3){font-size:14.5px}
+}
