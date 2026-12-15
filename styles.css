@@ -255,6 +255,20 @@ h2 em{font-style:italic}
 .buy-media{position:relative;min-height:100%}
 .buy-media img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;position:absolute;inset:0}
 .buy-badge{position:absolute;left:20px;top:20px;background:rgba(252,250,244,.92);padding:8px 14px;border-radius:999px;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase}
+.shelf-tag{
+  position:absolute;right:18px;bottom:18px;display:block;padding:11px 16px 12px;text-align:center;
+  background:#FCFAF4;color:var(--ink);border:1px solid rgba(30,35,28,.16);border-top:3px solid var(--clay);
+  border-radius:2px;box-shadow:0 16px 34px -20px rgba(30,35,28,.55);transform:rotate(-3deg);line-height:1;
+}
+.shelf-tag em{display:block;font-style:normal;font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);opacity:.72}
+.shelf-tag strong{display:block;margin:7px 0 6px;font-family:var(--serif);font-weight:400;font-size:34px;letter-spacing:-.02em}
+.shelf-tag strong::first-letter{color:var(--clay)}
+.shelf-tag span{display:block;font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);opacity:.64}
+@media (max-width:640px){
+  .shelf-tag{right:12px;bottom:12px;padding:8px 12px 9px}
+  .shelf-tag strong{font-size:27px;margin:5px 0 4px}
+  .shelf-tag em,.shelf-tag span{font-size:7.5px}
+}
 .buy-body{padding:clamp(30px,4.2vw,60px)}
 .buy-body .eyebrow{margin-bottom:14px}
 .buy-body h2{font-size:clamp(38px,4vw,56px);margin-bottom:12px}
