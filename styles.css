@@ -280,6 +280,13 @@ h2 em{font-style:italic}
 .product-facts dd{font-size:13px;color:var(--ink-soft);text-align:right}
 .buy-note{font-size:12.5px;line-height:1.65;color:var(--muted);max-width:42ch;margin-bottom:22px}
 .buy-note--flag{color:var(--ink);border-left:2px solid var(--clay);padding-left:10px;max-width:40ch}
+
+.buy-ings{margin:0 0 20px;padding-top:14px;border-top:1px solid var(--line)}
+.buy-ings-title{margin:0 0 8px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.buy-ings-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+.buy-ings-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:var(--ink-soft);border-bottom:1px solid var(--line-soft);padding:5px 0}
+.buy-ings-list b{font-weight:500;font-family:var(--serif);font-size:15px;color:var(--ink);white-space:nowrap}
+@media (max-width:640px){.buy-ings-list{grid-template-columns:1fr}}
 .buy-link{color:var(--ink)}
 
 .buy-card + .buy-card{margin-top:clamp(36px,4.5vw,60px)}
